@@ -1,0 +1,13 @@
+scenario,controller,avg_car_wait_s,max_car_wait_s,avg_walk_wait_s,max_walk_wait_s,cars_served,left_in_queue
+quiet night,fixed,1.870,11.480,1.571,7.480,6526,5
+quiet night,adaptive,0.977,9.950,1.099,6.750,6529,2
+balanced,fixed,3.084,27.650,1.785,7.460,43150,33
+balanced,adaptive,2.257,24.080,1.602,7.470,43162,21
+busy main, quiet side,fixed,13.162,120.710,1.808,7.480,48450,236
+busy main, quiet side,adaptive,1.634,27.280,1.642,7.450,48663,23
+main only,fixed,2.844,17.740,0.000,0.000,32275,37
+main only,adaptive,0.042,1.990,0.000,0.000,32312,0
+class change walkers,fixed,5.886,57.930,2.574,7.490,26822,53
+class change walkers,adaptive,4.465,37.730,2.427,7.490,26842,31
+rush hour,fixed,157.202,746.380,1.909,7.480,78410,7959
+rush hour,adaptive,4.982,57.200,1.836,7.490,86267,102
